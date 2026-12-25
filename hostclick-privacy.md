@@ -1,114 +1,68 @@
-Informativa sulla privacy – HostClick Manager
+# Informativa sulla privacy – HostClick Manager
 
-1. Titolare del trattamento
+Questa informativa descrive HostClick Manager per Android dalla versione 1.0.8. **I dati gestionali sono salvati sul dispositivo e non vengono sincronizzati automaticamente tra dispositivi.**
+
+## 1. Titolare del trattamento
 
 D’urbano Manuel – Click Solution
-
-Sede: [indirizzo professionale completo]
 
 Email: hostclick.manager@gmail.com
 
 La presente informativa descrive il trattamento dei dati personali nell’ambito dell’utilizzo dell’applicazione HostClick Manager, ai sensi del Regolamento UE 2016/679 (GDPR).
 
-2. Descrizione del servizio
+## 2. Descrizione del servizio
 
 HostClick Manager è un’applicazione gestionale destinata ai titolari e ai gestori di B&B, case vacanza, appartamenti e altre strutture ricettive.
 
-3. Dati personali trattati
+## 3. Dati personali trattati
 
-L’applicazione può trattare le seguenti categorie di dati:
+L’account comprende l’indirizzo email, l’identificativo utente e lo stato di verifica dell’indirizzo. Per mantenere la sessione, l’app conserva sul dispositivo un token di autenticazione protetto. L’app non salva la password nell’archivio gestionale.
 
-* Nome, cognome e indirizzo email dell’utente.
-* Identificativi dell’account e dati di autenticazione.
-* Informazioni relative alle strutture ricettive.
-* Dati anagrafici e recapiti degli ospiti inseriti dall’utente.
-* Informazioni relative a prenotazioni e soggiorni.
-* Importi, pagamenti, ricevute e informazioni amministrative.
-* Informazioni relative agli abbonamenti.
-* Identificativi tecnici e informazioni necessarie al funzionamento e alla sicurezza del servizio.
+L’archivio locale può contenere dati della struttura e del gestore, camere, nominativi e recapiti degli ospiti, soggiorni, prenotazioni, note, importi, acconti, pagamenti, spese, imposte, ricevute, progressivi e preferenze. Se scegli un contatto dalla rubrica, puoi importarne i recapiti.
 
-4. Finalità e basi giuridiche del trattamento
+Per gestire gli abbonamenti vengono trattati l’identificativo dell’account, il prodotto, i riferimenti delle transazioni, le date, lo stato della prova gratuita e il diritto di accesso. I servizi di autenticazione e acquisto possono inoltre trattare dati tecnici come l’indirizzo IP, la versione dell’app e informazioni sul dispositivo.
 
-I dati personali sono trattati per:
+## 4. Finalità e basi giuridiche
 
-* Consentire la registrazione e l’accesso all’applicazione.
-* Fornire le funzionalità del gestionale.
-* Consentire il salvataggio, il backup e la sincronizzazione dei dati.
-* Gestire e verificare gli abbonamenti.
-* Fornire assistenza tecnica.
-* Garantire la sicurezza del servizio.
-* Adempiere agli obblighi di legge.
+Click Solution tratta i dati necessari per fornire l’accesso, verificare gli acquisti, ripristinare l’abbonamento e rispondere alle richieste di assistenza nell’ambito dell’esecuzione del contratto. La protezione degli account e la prevenzione degli abusi si basano sul legittimo interesse alla sicurezza del servizio. Gli adempimenti fiscali, contabili e le altre attività prescritte dalla legge si basano sui relativi obblighi legali. Quando richiesto, il trattamento avviene previo consenso.
 
-Le basi giuridiche del trattamento comprendono l’esecuzione del contratto, l’adempimento degli obblighi di legge e il legittimo interesse alla sicurezza e al corretto funzionamento del servizio.
+## 5. Servizi esterni
 
-Il consenso viene richiesto quando previsto dalla normativa applicabile.
+* [Firebase Authentication](https://firebase.google.com/support/privacy) riceve le credenziali per la registrazione e l’accesso e gestisce verifica dell’email, sessione, recupero password e cancellazione dell’identità. Questa versione non invia l’archivio gestionale a Firebase.
+* [RevenueCat](https://www.revenuecat.com/privacy/) usa l’identificativo utente Firebase e le informazioni di acquisto per verificare la prova, l’abbonamento e il ripristino degli acquisti.
+* [Google Play](https://policies.google.com/privacy) distribuisce l’app e gestisce pagamenti, rinnovi e disdette. Click Solution non riceve i dati completi della carta di pagamento.
 
-5. Servizi di terze parti
+Se condividi preventivi, ricevute, PDF o altri file, i dati inclusi nel documento vengono comunicati ai destinatari e alle applicazioni che scegli. A questi servizi si applicano le rispettive informative. Se contatti l’assistenza, vengono trattati il tuo indirizzo email e le informazioni che invii. Non inviare password o archivi contenenti dati degli ospiti.
 
-HostClick Manager utilizza servizi tecnologici esterni per il proprio funzionamento, tra cui:
+## 6. Salvataggio locale e backup
 
-Google Firebase
+Le modifiche confermate vengono salvate nell’archivio privato del profilo sul dispositivo. L’app conserva uno storico locale limitato e crea una copia di sicurezza prima del ripristino di un archivio esistente. Accedere su un altro dispositivo o ripristinare un acquisto non trasferisce i dati gestionali.
 
-Utilizzato per l’autenticazione, la gestione dei dati e la sincronizzazione cloud.
+Il backup JSON comprende l’archivio gestionale corrente, le impostazioni, tutte le ricevute e i relativi progressivi. Il CSV serve a trasferire singole categorie di dati. **I file esportati non sono cifrati dall’app.** Conservali in uno spazio privato, limita l’accesso e trasferiscili con un mezzo sicuro. Prima di disinstallare l’app o cambiare dispositivo, esporta un JSON e verifica il ripristino sul nuovo dispositivo.
 
-Informativa: https://firebase.google.com/support/privacy
+La numerazione delle ricevute è locale, distinta per struttura e anno di emissione. Riparte da 1 ogni anno. Per evitare duplicati, non emettere ricevute da dispositivi diversi con archivi non sincronizzati.
 
-RevenueCat
+## 7. Dati degli ospiti
 
-Utilizzato per la gestione e la verifica degli abbonamenti.
+Il gestore della struttura è titolare del trattamento dei dati dei propri ospiti. Decide quali dati raccogliere, per quali finalità, su quale base giuridica e per quanto tempo conservarli. È responsabile della protezione del dispositivo, delle copie esportate e dei documenti condivisi. Per esercitare i propri diritti sui dati del soggiorno, gli ospiti possono rivolgersi direttamente alla struttura.
 
-Informativa: https://www.revenuecat.com/privacy/
+## 8. Sicurezza
 
-Google Play e Apple App Store
+L’app separa gli archivi dei diversi account. Le comunicazioni di autenticazione avvengono tramite HTTPS. La sessione resta attiva dopo la chiusura dell’app. Proteggi il dispositivo con un blocco schermo e usa “Salva ed esci” prima di cederlo a un’altra persona. La disconnessione conserva i dati locali.
 
-Utilizzati per la distribuzione dell’applicazione e la gestione degli acquisti sulle rispettive piattaforme.
+## 9. Conservazione
 
-Informative:
+L’archivio e le copie locali rimangono sul dispositivo fino alla loro rimozione o alla cancellazione dei dati dell’app. La disinstallazione può far perdere l’archivio. I file esportati restano nelle destinazioni scelte finché li elimini. I dati dell’account, degli acquisti e dell’assistenza sono conservati per il tempo necessario al servizio e alla gestione delle richieste. Possono essere conservati oltre tale periodo i dati necessari per obblighi di legge o per tutelare diritti nei termini applicabili.
 
-* https://policies.google.com/privacy
-* https://www.apple.com/legal/privacy/
+## 10. Eliminazione dell’account e dei dati
 
-I dati completi delle carte di pagamento utilizzate per acquistare gli abbonamenti sono gestiti dalle rispettive piattaforme di pagamento e non direttamente da Click Solution.
+In Impostazioni, nella sezione “Privacy e diritti sui dati”, scegli “Elimina account e dati”. Inserisci la password attuale e conferma. L’operazione elimina l’identità Firebase e l’archivio del profilo con il relativo storico su quel dispositivo. Prima di confermare, conserva i documenti soggetti a obblighi di legge. Elimina separatamente le copie sugli altri dispositivi e i file esportati.
 
-6. Salvataggio e sincronizzazione
+Puoi anche richiedere la cancellazione dell’account o di dati specifici scrivendo a [hostclick.manager@gmail.com](mailto:hostclick.manager@gmail.com) con oggetto “Richiesta eliminazione account HostClick Manager”. Indica l’email associata all’account e i dati interessati, senza inviare password. Usa questo canale anche per eventuali copie remote create da versioni precedenti, che la nuova versione non rimuove automaticamente. Le richieste sono gestite previa verifica dell’identità entro un mese, salvo proroghe ammesse dal GDPR.
 
-L’applicazione prevede il salvataggio dei dati sul dispositivo e la sincronizzazione attraverso servizi cloud.
+**La cancellazione dell’account non annulla l’abbonamento.** Per interrompere il rinnovo, gestisci l’abbonamento su Google Play o nello store di acquisto.
 
-Il trattamento dei dati avviene per consentire il funzionamento del gestionale, la continuità operativa e l’accesso ai dati da dispositivi compatibili.
-
-7. Dati degli ospiti delle strutture ricettive
-
-Il gestore della struttura ricettiva agisce quale titolare del trattamento dei dati personali dei propri ospiti ed è responsabile della loro raccolta e del loro utilizzo nel rispetto della normativa vigente.
-
-Click Solution, nella misura in cui tratta tali dati per conto del gestore nell’erogazione del servizio, opera quale responsabile del trattamento ai sensi dell’articolo 28 del GDPR.
-
-I relativi obblighi devono essere disciplinati mediante apposito accordo sul trattamento dei dati.
-
-8. Sicurezza dei dati
-
-Sono adottate misure tecniche e organizzative adeguate alla protezione dei dati personali, tenendo conto dei rischi del trattamento.
-
-Tali misure comprendono sistemi di autenticazione, protezione delle comunicazioni e controllo degli accessi.
-
-Nessun sistema informatico può garantire una sicurezza assoluta. L’utente è tenuto a custodire le proprie credenziali e a proteggere i dispositivi utilizzati.
-
-9. Conservazione dei dati
-
-I dati sono conservati per il tempo necessario all’erogazione del servizio, alla gestione del rapporto contrattuale e all’adempimento degli obblighi di legge.
-
-Eventuali dati soggetti a obblighi di conservazione possono essere mantenuti anche dopo la cessazione del servizio, limitatamente alle finalità previste dalla normativa.
-
-10. Eliminazione dell’account e dei dati
-
-L’utente può richiedere la cancellazione del proprio account e dei dati personali associati contattando:
-
-hostclick.manager@gmail.com
-
-La richiesta sarà gestita previa verifica dell’identità del richiedente e nel rispetto dei termini previsti dal GDPR.
-
-La cancellazione dell’account non comporta automaticamente l’annullamento degli abbonamenti acquistati tramite Google Play o Apple App Store, che devono essere gestiti attraverso le rispettive piattaforme.
-
-11. Diritti dell’interessato
+## 11. Diritti dell’interessato
 
 Nei limiti previsti dal GDPR, l’interessato può esercitare i seguenti diritti:
 
@@ -126,31 +80,31 @@ L’interessato ha inoltre diritto di presentare un reclamo al Garante per la pr
 
 https://www.garanteprivacy.it
 
-12. Trasferimento internazionale dei dati
+## 12. Trasferimento internazionale dei dati
 
 L’utilizzo di fornitori tecnologici internazionali può comportare il trattamento dei dati al di fuori dello Spazio economico europeo.
 
 Eventuali trasferimenti devono avvenire nel rispetto delle condizioni e delle garanzie previste dal GDPR.
 
-13. Pubblicità e vendita dei dati
+## 13. Pubblicità e vendita dei dati
 
 HostClick Manager non è finanziato mediante annunci pubblicitari.
 
 Click Solution non vende i dati personali degli utenti a fini pubblicitari.
 
-14. Destinatari del servizio
+## 14. Destinatari del servizio
 
 HostClick Manager è destinato a utenti maggiorenni che svolgono attività di gestione di strutture ricettive.
 
 L’applicazione non è progettata per essere utilizzata direttamente da minori.
 
-15. Modifiche all’informativa
+## 15. Modifiche all’informativa
 
 La presente informativa può essere aggiornata in seguito a modifiche normative, tecniche o funzionali del servizio.
 
 La versione aggiornata sarà resa disponibile attraverso i canali ufficiali dell’applicazione.
 
-16. Contatti
+## 16. Contatti
 
 D’urbano Manuel – Click Solution
 
