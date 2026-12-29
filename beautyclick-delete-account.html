@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Eliminazione account e dati | BeautyClick Manager</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;max-width:740px;margin:3rem auto;padding:0 1.2rem;color:#30223b}h1,h2{line-height:1.2}h2{margin-top:2rem}a{color:#673982}aside,details{padding:1.2rem;background:#f6f1f8;border-radius:1rem}button,.cta{background:#562968;color:white;text-decoration:none;padding:.75rem 1rem;border:none;border-radius:.6rem;display:inline-block;font:inherit;cursor:pointer}label,input,output{display:block;width:100%;margin:.6rem 0;overflow-wrap:anywhere}input{box-sizing:border-box;font:inherit;padding:.45rem}
+</style></head>
+<body><main>
+<strong>BeautyClick Manager · Manuel D’urbano</strong>
+<h1>Eliminazione account e dati</h1>
+<aside><strong>Puoi fare richiesta anche senza l’app.</strong>
+<p>Scrivi a <a href="mailto:hostclick.manager@gmail.com">hostclick.manager@gmail.com</a> con oggetto “Cancellazione BeautyClick Manager”. Specifica se vuoi eliminare l’identità anonima, l’intero archivio cloud del salone o solo determinati dati. Indica se hai ancora accesso al dispositivo e al codice di recupero. Non allegare schede clienti, backup, credenziali, codici di invito, collegamento o recupero.</p>
+<a class="cta" href="mailto:hostclick.manager@gmail.com?subject=Cancellazione%20BeautyClick%20Manager">Invia richiesta via email</a></aside>
+<h2>Come verifichiamo la richiesta</h2>
+<p>La sola email non autorizza la cancellazione. Per l’archivio ti invieremo una sfida monouso. Genera qui la prova di possesso del codice di recupero e rispondi con il solo risultato. Il codice resta nel browser. In assenza del codice o per una singola identità, l’assistenza verificherà la disponibilità del dispositivo autenticato o la titolarità documentata del salone e il collegamento all’archivio. Se non è possibile identificare con certezza i dati interessati, non procederemo alla cancellazione. Riceverai l’esito via email.</p>
+<details><summary>Genera la prova per l’assistenza</summary>
+<p>Solo se hai richiesto la cancellazione dell’intero archivio. Verifica di essere su yjy5n6gdjg-create.github.io. Non condividere il codice BCR1.</p>
+<label>Sfida ricevuta per email<input id="challenge" autocomplete="off" maxlength="64"></label>
+<label>Codice di recupero BCR1<input type="password" id="secret" autocomplete="off" maxlength="81"></label>
+<button id="generate" type="button">Genera prova di cancellazione</button>
+<output id="proof" aria-live="polite"></output></details>
+<h2>Eliminazione dall’app Android dalla Build 29</h2>
+<p>In Impostazioni → Privacy e termini esporta prima un backup se desideri conservarlo. Con “Elimina archivio cloud” inserisci il codice di recupero del titolare e conferma due volte. Poi usa “Elimina identità cloud” e conferma due volte. Se vuoi eliminare solo l’identità, scollega il dispositivo prima di eliminarla. Per cancellare anche i dati locali scegli “Elimina dati locali” su ciascun dispositivo.</p>
+<h2>Che cosa viene eliminato</h2>
+<p>La rimozione dell’archivio cancella dal database attivo i dati sincronizzati, comprese schede, foto, agenda, vendite, incassi, revisioni, collegamenti e codici dell’archivio. Tutti i dispositivi perdono la sincronizzazione. La rimozione dell’identità elimina l’utente anonimo Firebase di quel dispositivo e il suo contatore di richieste. Le identità degli altri dispositivi restano separate. Il solo scollegamento mantiene l’archivio.</p>
+<h2>Che cosa resta e per quanto</h2>
+<p>Copie locali, esportazioni, messaggi già trasferiti e backup esterni restano fino alla cancellazione da parte di chi li controlla. Gli abbonamenti continuano fino alla disdetta in Google Play. Per i dati gestiti da RevenueCat o gli inviti richiedi una verifica separata allo stesso indirizzo. I pass tester durano 60 giorni dal riscatto, la scadenza non elimina automaticamente le impronte antifrode. Le richieste restano per il tempo necessario alla gestione e all’eventuale tutela dei diritti. Eventuali obblighi legali prevalgono per il periodo imposto dalla legge. Le durate precise dei log, dei backup tecnici e dei registri di acquisto dei fornitori non sono confermate.</p>
+<p>Per i dati della tua scheda cliente contatta il salone che la gestisce.</p>
+<a href="beautyclick-privacy.html">Informativa privacy</a>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+el('generate').onclick=async()=>{
+ const code=el('secret').value.trim(),challenge=el('challenge').value.trim();
+ el('secret').value='';
+ const out=el('proof');out.textContent='';
+ try{
+  const [,id,secret]=/^BCR1\.([a-f0-9]{32})\.([A-Za-z0-9_-]{43})$/.exec(code);
+  if(!/^[a-f0-9]{64}$/.test(challenge))throw Error();
+  const encode=s=>new TextEncoder().encode(s);
+  const key=await crypto.subtle.importKey('raw',await crypto.subtle.digest('SHA-256',encode(secret)),{name:'HMAC',hash:'SHA-256'},false,['sign']);
+  const signature=await crypto.subtle.sign('HMAC',key,encode('delete:'+id+':'+challenge));
+  out.textContent=id+'.'+Array.from(new Uint8Array(signature),x=>x.toString(16).padStart(2,'0')).join('');
+ }catch{out.textContent='Verifica sfida e codice di recupero.'}
+};
+</script></body></html>
