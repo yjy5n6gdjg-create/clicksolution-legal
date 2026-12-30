@@ -39,9 +39,9 @@ Le copie locali e i file esportati vanno eliminati separatamente. Alcuni identif
 
 ### Abbonamenti e acquisti
 
-Apple gestisce i pagamenti degli abbonamenti tramite App Store. HostClick usa StoreKit e RevenueCat per verificare l’accesso alle funzionalità, l’idoneità alle offerte, gli acquisti e i ripristini. La verifica può avvenire anche se non hai ancora acquistato un abbonamento.
+Apple gestisce i pagamenti degli abbonamenti tramite App Store. HostClick usa StoreKit per verificare l’accesso alle funzionalità, l’idoneità alle offerte, gli acquisti e i ripristini. La verifica può avvenire anche se non hai ancora acquistato un abbonamento.
 
-Apple e RevenueCat possono trattare identificativi tecnici e dell’utente, informazioni sul dispositivo, indirizzo IP, prodotto, cronologia delle transazioni, date di rinnovo o scadenza e stato dell’abbonamento. HostClick non invia l’archivio gestionale a RevenueCat per queste verifiche. La cancellazione dell’archivio non annulla l’abbonamento, che puoi gestire nelle impostazioni del tuo account Apple.
+Apple può trattare identificativi tecnici e dell’utente, informazioni sul dispositivo, indirizzo IP, prodotto, cronologia delle transazioni, date di rinnovo o scadenza e stato dell’abbonamento. Per verificare gli acquisti, HostClick legge sul dispositivo le transazioni firmate da Apple senza trasmettere l’archivio gestionale. La cancellazione dell’archivio non annulla l’abbonamento, che puoi gestire nelle impostazioni del tuo account Apple.
 
 ### Esportazioni, condivisione e assistenza
 
@@ -57,9 +57,9 @@ I dati di assistenza e abbonamento sono conservati per il tempo necessario a ges
 
 ### Fornitori e trasferimenti internazionali
 
-Firebase Authentication opera negli Stati Uniti. Anche Apple, Google e RevenueCat possono trattare dati fuori dallo Spazio economico europeo. Per i trasferimenti si applicano, secondo il caso, decisioni di adeguatezza o garanzie appropriate come le clausole contrattuali standard. Puoi chiedere informazioni sulle garanzie al titolare e consultare le fonti dei fornitori.
+Firebase Authentication opera negli Stati Uniti. Anche Apple e Google possono trattare dati fuori dallo Spazio economico europeo. Per i trasferimenti si applicano, secondo il caso, decisioni di adeguatezza o garanzie appropriate come le clausole contrattuali standard. Puoi chiedere informazioni sulle garanzie al titolare e consultare le fonti dei fornitori.
 
-[Apple](https://www.apple.com/it/legal/privacy/) · [RevenueCat](https://www.revenuecat.com/privacy/) · [Firebase](https://firebase.google.com/support/privacy) · [Condizioni sul trattamento](https://firebase.google.com/terms/data-processing-terms) · [Clausole contrattuali standard](https://firebase.google.com/terms/firebase-sccs)
+[Apple](https://www.apple.com/it/legal/privacy/) · [Firebase](https://firebase.google.com/support/privacy) · [Condizioni sul trattamento](https://firebase.google.com/terms/data-processing-terms) · [Clausole contrattuali standard](https://firebase.google.com/terms/firebase-sccs)
 
 ### Come esercitare i tuoi diritti
 
