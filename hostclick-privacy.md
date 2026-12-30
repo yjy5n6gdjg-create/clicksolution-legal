@@ -1,5 +1,76 @@
 # Informativa sulla privacy – HostClick Manager
 
+Scegli la versione che usi per sapere dove vengono conservati i dati e come cancellarli.
+
+[Apple · iPhone e iPad](#ios) · [Android](#android)
+
+<a id="ios"></a>
+
+## HostClick Manager per iOS e iPadOS
+
+Versione 1.0 · 30 dicembre 2026
+
+### Chi tratta i dati
+
+Manuel D’urbano – Click Solution è il titolare del trattamento per la fornitura del servizio, la gestione degli abbonamenti e l’assistenza. Per domande o richieste scrivi a [hostclick.manager@gmail.com](mailto:hostclick.manager@gmail.com).
+
+Il gestore della struttura decide quali dati degli ospiti registrare, per quali finalità, per quanto tempo e con chi condividerli. Di norma è il titolare del trattamento di questi dati e deve informare gli ospiti. Quando gestisce l’archivio sincronizzato per conto della struttura, Click Solution opera come responsabile del trattamento e si avvale di Google Firebase.
+
+### Cosa resta sul dispositivo
+
+Puoi usare l’archivio senza creare un account gestionale. Per impostazione predefinita l’archivio resta sul dispositivo. In base a ciò che inserisci può includere i dati seguenti.
+
+- dati della struttura, indirizzo, camere, logo e preferenze
+- nomi, email, telefoni, indirizzi e contatti che scegli di importare dalla rubrica
+- prenotazioni, date di soggiorno, note, preventivi, ricevute e relativi numeri progressivi
+- importi, acconti, saldi, spese, intestatario del conto e IBAN del gestore, se inseriti.
+
+L’IBAN serve a comunicare agli ospiti le coordinate per il bonifico. HostClick registra gli importi indicati dal gestore e non esegue bonifici. I promemoria sono locali. Se attivi il blocco dell’app, il sistema operativo verifica lo sblocco senza comunicare a HostClick il codice o i dati biometrici.
+
+### Sincronizzazione facoltativa
+
+La sincronizzazione è inizialmente disattivata. Se la attivi, HostClick trasferisce l’archivio gestionale, inclusi i dati indicati sopra, a Firebase Realtime Database nella regione europe-west1 (Belgio). Questo consente di aggiornare e recuperare l’archivio sui dispositivi autorizzati. Chi ha accesso a un dispositivo collegato può consultare i dati sincronizzati.
+
+Firebase Authentication genera un identificativo tecnico pseudonimo per ciascuna installazione collegata, senza chiedere email o password. L’identificativo e il nome del dispositivo permettono di gestire gli accessi all’archivio. I fornitori possono trattare dati tecnici come l’indirizzo IP per gestire le connessioni e prevenire abusi.
+
+**Scollegare tutti i dispositivi o disinstallare l’app lascia intatto l’archivio cloud.** I dati sincronizzati restano disponibili fino alla cancellazione esplicita. Prima di scollegare l’ultimo dispositivo, apri **Impostazioni → Backup e dati → Sincronizzazione dispositivi** su un dispositivo autorizzato. Da qui puoi revocare gli accessi, rigenerare il codice di recupero o eliminare l’archivio cloud confermando l’operazione.
+
+Le copie locali e i file esportati vanno eliminati separatamente. Alcuni identificativi di autenticazione e registri tecnici possono essere conservati anche dopo la cancellazione dell’archivio per esigenze di sicurezza o obblighi di legge. Per chiedere la cancellazione dei dati residui scrivi all’indirizzo indicato sopra.
+
+### Abbonamenti e acquisti
+
+Apple gestisce i pagamenti degli abbonamenti tramite App Store. HostClick usa StoreKit e RevenueCat per verificare l’accesso alle funzionalità, l’idoneità alle offerte, gli acquisti e i ripristini. La verifica può avvenire anche se non hai ancora acquistato un abbonamento.
+
+Apple e RevenueCat possono trattare identificativi tecnici e dell’utente, informazioni sul dispositivo, indirizzo IP, prodotto, cronologia delle transazioni, date di rinnovo o scadenza e stato dell’abbonamento. HostClick non invia l’archivio gestionale a RevenueCat per queste verifiche. La cancellazione dell’archivio non annulla l’abbonamento, che puoi gestire nelle impostazioni del tuo account Apple.
+
+### Esportazioni, condivisione e assistenza
+
+Quando esporti dati o condividi un documento o un messaggio, i destinatari, le app e i servizi di archiviazione che scegli possono riceverne il contenuto. I file JSON, CSV e PDF esportati sono leggibili. Conservali in uno spazio privato e rimuovi le copie superflue anche dalle cartelle sincronizzate.
+
+Se chiedi assistenza, trattiamo il tuo recapito e le informazioni che ci invii per rispondere alla richiesta. Evita di inviare dati degli ospiti, codici di accesso o archivi completi.
+
+### Finalità, basi giuridiche e conservazione
+
+Ai sensi dell’articolo 6 del GDPR, per le attività di cui è titolare Click Solution tratta i dati necessari a fornire il servizio richiesto, gestire gli abbonamenti e prestare assistenza in esecuzione del contratto. Per tutelare gli accessi e prevenire abusi si basa sul legittimo interesse alla sicurezza del servizio. Tratta inoltre i dati richiesti per adempiere agli obblighi di legge. Il mancato conferimento dei dati necessari a una funzione può impedirne l’uso.
+
+I dati di assistenza e abbonamento sono conservati per il tempo necessario a gestire la richiesta o il rapporto contrattuale e per gli eventuali termini imposti dalla legge. I dati tecnici sono conservati per il tempo necessario alla sicurezza e al funzionamento del servizio. HostClick non usa questi dati per pubblicità comportamentale o monitoraggio pubblicitario tra app e siti di terzi.
+
+### Fornitori e trasferimenti internazionali
+
+Firebase Authentication opera negli Stati Uniti. Anche Apple, Google e RevenueCat possono trattare dati fuori dallo Spazio economico europeo. Per i trasferimenti si applicano, secondo il caso, decisioni di adeguatezza o garanzie appropriate come le clausole contrattuali standard. Puoi chiedere informazioni sulle garanzie al titolare e consultare le fonti dei fornitori.
+
+[Apple](https://www.apple.com/it/legal/privacy/) · [RevenueCat](https://www.revenuecat.com/privacy/) · [Firebase](https://firebase.google.com/support/privacy) · [Condizioni sul trattamento](https://firebase.google.com/terms/data-processing-terms) · [Clausole contrattuali standard](https://firebase.google.com/terms/firebase-sccs)
+
+### Come esercitare i tuoi diritti
+
+Scrivi a [hostclick.manager@gmail.com](mailto:hostclick.manager@gmail.com) per chiedere accesso, rettifica, cancellazione, limitazione o portabilità dei dati, oppure per opporti al trattamento nei casi previsti. Puoi revocare un eventuale consenso senza pregiudicare la liceità del trattamento precedente e presentare reclamo al [Garante per la protezione dei dati personali](https://www.garanteprivacy.it/). Se sei ospite e la richiesta riguarda un soggiorno, rivolgiti alla struttura che ha registrato i dati.
+
+---
+
+<a id="android"></a>
+
+## HostClick Manager per Android
+
 Questa informativa descrive HostClick Manager per Android dalla versione 1.0.8. **I dati gestionali sono salvati sul dispositivo e non vengono sincronizzati automaticamente tra dispositivi.**
 
 ## 1. Titolare del trattamento
