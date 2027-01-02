@@ -1,6 +1,8 @@
 # Informativa sulla privacy – HostClick Manager
 
-Scegli la versione che usi per sapere dove vengono conservati i dati e come cancellarli.
+**Versione con Google Drive (build 46)** · [Leggi la nuova informativa privacy in italiano e inglese](hostclick-privacy-drive.html) · [Home page](hostclick.html)
+
+**Versioni precedenti con Firebase** · Scegli la piattaforma per sapere dove vengono conservati i dati e come cancellarli.
 
 [Apple · iPhone e iPad](#ios) · [Android](#android)
 
